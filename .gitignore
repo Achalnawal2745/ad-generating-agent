@@ -1,0 +1,25 @@
+# Python
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Environment Variables (IMPORTANT)
+.env
+
+# Generated Assets
+audio.mp3
+generated_image_url.txt
+working_ads.json
+
+# Node / Remotion
+node_modules/
+remotion-ad-engine/node_modules/
+remotion-ad-engine/out/
+remotion-ad-engine/public/ad-audio.mp3
+remotion-ad-engine/public/ad-image.png
+
+# OS Files
+.DS_Store
+Thumbs.db

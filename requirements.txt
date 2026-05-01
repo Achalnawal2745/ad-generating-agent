@@ -1,0 +1,11 @@
+crewai
+langchain
+langchain-openai
+python-dotenv
+apify-client
+requests
+elevenlabs
+pydantic
+litellm
+mutagen
+gTTS
